@@ -1,6 +1,7 @@
 package com.example.StudentManagement.Entity;
 import jakarta.persistence.*;
 @Entity
+//@Table(name="student_table")
 public class Student {
 
     @Id

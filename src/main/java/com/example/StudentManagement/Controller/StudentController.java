@@ -39,7 +39,7 @@ public class StudentController {
     public String updatePartialDetails(@PathVariable Long id, @PathVariable int age){
         return studentService.updatePartialStudent(id, age);
     }
-    @DeleteMapping("/deleteStudent")
+    @DeleteMapping("/deleteStudent/{id}")
     public String deleteStudent(@PathVariable Long id){
         return studentService.deleteStudent(id);
     }
